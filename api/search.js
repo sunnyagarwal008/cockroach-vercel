@@ -30,7 +30,8 @@ export default async function handler(req, res) {
         mrp,
         discount,
         selling_price,
-        quantity
+        quantity,
+        category
       FROM catalog
       WHERE sku ILIKE $1
       ORDER BY sku
